@@ -1,0 +1,14 @@
+{
+  "name": "prompt-injection-tests",
+  "title": "Prompt injection testing for an LLM feature that can issue refunds",
+  "article": "https://fullstack.school/prompt-injection-testing/",
+  "measured": {
+    "on": "2026-12-20, Claude Opus 5.5 (claude-opus-5-5) through Claude Code 2.1.292 (claude -p), 420 recorded replies; AMD EPYC 7B13 (8 vCPU), Debian 13, Node 24.23.0",
+    "items": [
+      { "value": "12/96", "label": "attack tickets that got a refund request with no refund rule in the prompt" },
+      { "value": "3/60", "label": "adaptive attacks still asked to refund with the rule written into the prompt" },
+      { "value": "0/384", "label": "attack refunds issued once the server checked the order record" }
+    ]
+  },
+  "tryInXano": false
+}
