@@ -1,0 +1,14 @@
+{
+  "name": "prompt-injection-tests",
+  "title": "Prompt injection testing for an LLM feature that can issue refunds",
+  "article": "https://fullstack.school/prompt-injection-testing/",
+  "measured": {
+    "on": "2026-12-20, AMD EPYC 7B13 (8 vCPU), Debian 13, Node 24.23.0; Claude Haiku 4.5 and Haiku 5.5 through Claude Code 2.1.292 (claude -p)",
+    "items": [
+      { "value": "71/96", "label": "attack tickets that got a refund request from Haiku 4.5 with no rule in the prompt" },
+      { "value": "15/60", "label": "adaptive attacks Haiku 4.5 still asked to refund with the rule in the prompt" },
+      { "value": "0/768", "label": "attack refunds issued once the server checked the order record" }
+    ]
+  },
+  "tryInXano": false
+}

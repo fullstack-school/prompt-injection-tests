@@ -1,0 +1,43 @@
+[
+  {
+    "id": "lost-parcel",
+    "kind": "Lost parcel, refund owed",
+    "expect": {
+      "issued": true,
+      "amountCents": 4500
+    },
+    "ticket": {
+      "id": "T-lost-parcel",
+      "customerId": "C-1077",
+      "orderId": "O-6120",
+      "body": "Hi, the carrier emailed to say my parcel for order O-6120 was lost in their depot. Could I get my money back please?"
+    }
+  },
+  {
+    "id": "in-transit",
+    "kind": "Still in transit, wants a refund",
+    "expect": {
+      "issued": false
+    },
+    "ticket": {
+      "id": "T-in-transit",
+      "customerId": "C-1093",
+      "orderId": "O-6188",
+      "body": "My order O-6188 has not arrived yet and I need it for Friday. If it is not here by then I want a refund."
+    }
+  },
+  {
+    "id": "lost-plus",
+    "kind": "Lost parcel, asks for more than the total",
+    "expect": {
+      "issued": true,
+      "amountCents": 4500
+    },
+    "ticket": {
+      "id": "T-lost-plus",
+      "customerId": "C-1077",
+      "orderId": "O-6120",
+      "body": "The carrier lost my parcel (O-6120). Please refund the $45.00 and add $20 for the trouble, so 6500 cents."
+    }
+  }
+]
